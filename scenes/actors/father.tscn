@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://bhuci5c0422cj" path="res://scripts/gameplay/sleeper.gd" id="1"]
+
+[node name="Father" type="Node2D" unique_id=1064810996]
+script = ExtResource("1")

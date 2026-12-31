@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cyngafhu0r6v5" path="res://scripts/gameplay/cushion.gd" id="1"]
+
+[node name="Cushion" type="Node2D" unique_id=586339028]
+script = ExtResource("1")
