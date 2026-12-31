@@ -62,5 +62,5 @@ func _apply(code: String) -> void :
 	current = code
 	TranslationServer.set_locale(code)
 	if OS.has_feature("web"):
-		JavaScriptBridge.eval("document.documentElement.lang = '%s'" % code, true)
+		JavaScriptBridge.eval("document.documentElement.lang = '%s'; document.title = %s" % [code, JSON.stringify(tr("GAME_TITLE"))], true)
 	EventBus.locale_changed.emit(code)

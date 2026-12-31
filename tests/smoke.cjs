@@ -12,6 +12,8 @@ const server = http.createServer((req, res) => {
 	fs.createReadStream(file).pipe(res);
 });
 
+const titles = { es: 'Las llaves de papá', en: "Dad's Keys", ar: 'مفاتيح بابا' };
+
 const cases = [
 	['?lang=es', 'en-US', 'es', false],
 	['?lang=en', 'es-ES', 'en', true],
@@ -36,6 +38,7 @@ async function check(browser, base, [query, locale, expected, touch]) {
 	}, null, { timeout: 90000, polling: 500 });
 	await page.waitForTimeout(1500);
 	assert.equal(await page.evaluate(() => document.documentElement.lang), expected, `idioma con "${query}"`);
+	assert.equal(await page.title(), titles[expected], 'título de la pestaña');
 	assert.match(await page.getAttribute('meta[name=robots]', 'content'), /noindex/);
 	assert.deepEqual(errors, []);
 	console.log('ok', query || '(sin lang)', locale, '->', expected, touch ? 'táctil' : 'escritorio');

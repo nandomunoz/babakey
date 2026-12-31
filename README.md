@@ -1,7 +1,7 @@
 # Las llaves de papá
 
 Juego de plataformas y sigilo hecho con Godot 4.8. Se juega en el navegador, en ordenador, móvil o tablet:
-https://nandomunoz.github.io/babakey/
+https://nandomunoz.com/babakey/
 
 ## Controles
 
