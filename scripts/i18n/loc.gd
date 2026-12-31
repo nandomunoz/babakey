@@ -46,6 +46,9 @@ func set_locale(code: String) -> void :
 	_apply(code)
 	first_run = false
 	SaveManager.set_value("settings", "locale", code)
+	if OS.has_feature("web"):
+		# Para que la pantalla de carga (web/shell.html) salga en el mismo idioma.
+		JavaScriptBridge.eval("try { localStorage.setItem('babakey-lang', '%s') } catch (e) {}" % code, true)
 
 
 func is_rtl() -> bool:
