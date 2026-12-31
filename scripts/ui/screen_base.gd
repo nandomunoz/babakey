@@ -45,6 +45,7 @@ func _ready() -> void :
 	_build()
 	resized.connect(_fit)
 	_fit()
+	_fit.call_deferred()
 	EventBus.input_mode_changed.connect( func(_m: int) -> void : focus_first())
 	focus_first.call_deferred()
 
@@ -65,6 +66,9 @@ func _fit() -> void :
 		(grid[0] as GridContainer).columns = grid[2] if portrait else grid[1]
 
 
+	# Si el contenido no cabe en alto, se reduce para que no se corte el último botón.
+	if not _fill_height:
+		k = minf(k, size.y / (box.get_combined_minimum_size().y + 12.0))
 	var room: = size / k
 	if _fill_height:
 		var margins: = _margin.get_theme_constant(&"margin_top") + _margin.get_theme_constant(&"margin_bottom")

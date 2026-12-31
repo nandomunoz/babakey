@@ -58,9 +58,15 @@ func format_time(seconds: float) -> String:
 	return "%d:%02d" % [total / 60, total % 60]
 
 
+func _update_title() -> void :
+	get_tree().root.title = tr("GAME_TITLE")
+
+
 func _apply(code: String) -> void :
 	current = code
 	TranslationServer.set_locale(code)
 	if OS.has_feature("web"):
 		JavaScriptBridge.eval("document.documentElement.lang = '%s'" % code, true)
+	# Diferido: al arrancar, Godot pone el título del proyecto después de los autoloads.
+	_update_title.call_deferred()
 	EventBus.locale_changed.emit(code)
