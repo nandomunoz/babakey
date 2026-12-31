@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" translate="no">
 	<head>
 		<meta charset="utf-8">
 		<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
@@ -71,9 +71,71 @@ body {
 }
 
 #status-progress {
-	bottom: 10%;
-	width: 50%;
+	bottom: max(7%, env(safe-area-inset-bottom));
+	width: min(78%, 26rem);
 	margin: 0 auto;
+	color: #ffdb80;
+	font: 600 1.05rem/1.4 system-ui, 'Noto Sans', 'Noto Sans Arabic', Arial, sans-serif;
+	text-shadow: 0 2px 0 #1a0f12, 0 0 6px #1a0f12;
+}
+
+#load-text {
+	display: flex;
+	justify-content: space-between;
+	margin-bottom: 0.4rem;
+}
+
+#load-percent {
+	font-variant-numeric: tabular-nums;
+}
+
+#load-track {
+	height: 1rem;
+	overflow: hidden;
+	background: #2b1416;
+	border: 3px solid #a8713a;
+	border-radius: 6px;
+}
+
+#load-fill {
+	height: 100%;
+	background: #e7a43a;
+	transform: scaleX(0);
+	transform-origin: left;
+}
+
+#status-progress[dir=rtl] #load-fill {
+	transform-origin: right;
+}
+
+/* Solo transform: el navegador la anima aunque el hilo principal esté ocupado arrancando. */
+#status-progress.preparing #load-fill {
+	width: 35%;
+	animation: load-slide 1.3s ease-in-out infinite alternate;
+}
+
+#status-progress.preparing[dir=rtl] #load-fill {
+	animation-direction: alternate-reverse;
+	margin-right: 65%;
+}
+
+@keyframes load-slide {
+	from { transform: translateX(0); }
+	to { transform: translateX(186%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	#status-progress.preparing #load-fill {
+		width: 100%;
+		margin: 0;
+		transform: none;
+		animation: load-pulse 2s ease-in-out infinite alternate;
+	}
+}
+
+@keyframes load-pulse {
+	from { opacity: 1; }
+	to { opacity: 0.55; }
 }
 
 #status-notice {
@@ -91,6 +153,7 @@ body {
 }
 		</style>
 		<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex, noai, noimageai">
+		<meta name="google" content="notranslate">
 		<meta name="referrer" content="no-referrer">
 		<meta name="theme-color" content="#121729">
 		<meta name="mobile-web-app-capable" content="yes">
@@ -117,7 +180,10 @@ html, body {
 
 		<div id="status">
 			<img id="status-splash" class="$GODOT_SPLASH_CLASSES" src="$GODOT_SPLASH" alt="">
-			<progress id="status-progress"></progress>
+			<div id="status-progress">
+				<div id="load-text"><span id="load-label"></span><span id="load-percent"></span></div>
+				<div id="load-track" role="progressbar" aria-labelledby="load-label" aria-valuemin="0" aria-valuemax="100"><div id="load-fill"></div></div>
+			</div>
 			<div id="status-notice"></div>
 		</div>
 
@@ -125,12 +191,53 @@ html, body {
 		<script>
 const GODOT_CONFIG = $GODOT_CONFIG;
 const GODOT_THREADS_ENABLED = $GODOT_THREADS_ENABLED;
-const engine = new Engine(GODOT_CONFIG);
+let onLoadProgress = () => {};
+const engine = new Engine({ ...GODOT_CONFIG, onProgress: (current, total) => onLoadProgress(current, total) });
 
 (function () {
 	const statusOverlay = document.getElementById('status');
 	const statusProgress = document.getElementById('status-progress');
 	const statusNotice = document.getElementById('status-notice');
+
+	// Mismo orden que el juego (loc.gd): ?lang=, idioma guardado, navegador, inglés.
+	const loadTexts = {
+		es: ['Descargando…', 'Preparando el juego…'],
+		en: ['Downloading…', 'Getting the game ready…'],
+		ar: ['جارٍ التنزيل…', 'جارٍ تجهيز اللعبة…'],
+	};
+	let savedLang = '';
+	try {
+		savedLang = localStorage.getItem('babakey-lang') || '';
+	} catch (e) { /* almacenamiento bloqueado */ }
+	const loadLang = [new URLSearchParams(location.search).get('lang'), savedLang, navigator.language]
+		.map((code) => (code || '').toLowerCase().split(/[-_]/)[0])
+		.find((code) => Object.hasOwn(loadTexts, code)) || 'en';
+	const loadLabel = document.getElementById('load-label');
+	const loadPercent = document.getElementById('load-percent');
+	const loadTrack = document.getElementById('load-track');
+	const loadFill = document.getElementById('load-fill');
+	statusProgress.lang = loadLang;
+	statusProgress.dir = loadLang === 'ar' ? 'rtl' : 'ltr';
+	loadLabel.textContent = loadTexts[loadLang][0];
+
+	function showProgress(current, total) {
+		const ratio = total > 0 ? Math.min(current / total, 1) : 0;
+		if (ratio >= 1) {
+			// Descargado: falta compilar y arrancar, que no informa de su avance.
+			if (!statusProgress.classList.contains('preparing')) {
+				loadLabel.textContent = loadTexts[loadLang][1];
+				loadPercent.textContent = '';
+				loadTrack.removeAttribute('aria-valuenow');
+				loadFill.style.transform = '';
+				statusProgress.classList.add('preparing');
+			}
+			return;
+		}
+		const percent = Math.floor(ratio * 100);
+		loadPercent.textContent = percent + '%';
+		loadTrack.setAttribute('aria-valuenow', percent);
+		loadFill.style.transform = 'scaleX(' + ratio + ')';
+	}
 
 	let initializing = true;
 	let statusMode = '';
@@ -211,17 +318,22 @@ const engine = new Engine(GODOT_CONFIG);
 		}
 	} else {
 		setStatusMode('progress');
-		engine.startGame({
-			'onProgress': function (current, total) {
-				if (current > 0 && total > 0) {
-					statusProgress.value = current;
-					statusProgress.max = total;
-				} else {
-					statusProgress.removeAttribute('value');
-					statusProgress.removeAttribute('max');
-				}
-			},
-		}).then(() => {
+		onLoadProgress = showProgress;
+		// Lo mismo que engine.startGame(), con una pausa para pintar «Preparando» antes de
+		// arrancar: el arranque bloquea la página varios segundos en equipos lentos.
+		const pack = GODOT_CONFIG.mainPack || GODOT_CONFIG.executable + '.pck';
+		Promise.all([
+			engine.init(GODOT_CONFIG.executable),
+			engine.preloadFile(pack, pack),
+		]).then(() => {
+			showProgress(1, 1);
+			return new Promise((resolve) => {
+				requestAnimationFrame(() => requestAnimationFrame(resolve));
+				setTimeout(resolve, 200); // pestaña en segundo plano: no hay fotogramas
+			});
+		}).then(() => engine.start({
+			args: ['--main-pack', pack].concat(GODOT_CONFIG.args || []),
+		})).then(() => {
 			setStatusMode('hidden');
 		}, displayFailureNotice);
 	}

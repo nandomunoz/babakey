@@ -31,6 +31,7 @@ async function check(browser, base, [query, locale, expected, touch]) {
 	page.on('pageerror', (e) => errors.push(e.message));
 	page.on('console', (m) => { if (/SCRIPT ERROR|^ERROR/.test(m.text())) errors.push(m.text()); });
 	await page.goto(base + query);
+	assert.equal(await page.evaluate(() => document.getElementById('status-progress')?.lang), expected, 'idioma de la barra de carga');
 	// El motor retira #status al arrancar.
 	await page.waitForFunction(() => {
 		const status = document.getElementById('status');
