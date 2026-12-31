@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://7u1booyvmc7" path="res://scripts/gameplay/clock.gd" id="1"]
+
+[node name="Clock" type="Node2D" unique_id=40882146]
+script = ExtResource("1")

@@ -1,0 +1,339 @@
+# Las llaves de papá — en
+msgid ""
+msgstr ""
+"Project-Id-Version: las-llaves-de-papa\n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "GAME_TITLE"
+msgstr "Dad's Keys"
+
+msgid "GAME_SUBTITLE"
+msgstr "Don't wake him up."
+
+msgid "MENU_PLAY"
+msgstr "Play"
+
+msgid "MENU_LANGUAGE"
+msgstr "Language"
+
+msgid "MENU_QUIT"
+msgstr "Quit"
+
+msgid "MENU_BACK"
+msgstr "Back"
+
+msgid "LANG_TITLE"
+msgstr "Language"
+
+msgid "CHAR_SELECT_TITLE"
+msgstr "Choose a kid"
+
+msgid "CHAR_OSAMA_NAME"
+msgstr "Osama"
+
+msgid "CHAR_BASMA_NAME"
+msgstr "Basma"
+
+msgid "CHAR_HAMUDE_NAME"
+msgstr "Hamude"
+
+msgid "CHAR_HOSAM_NAME"
+msgstr "Hosam"
+
+msgid "CHAR_OSAMA_DESC"
+msgstr "Runs and jumps further, but makes more noise."
+
+msgid "CHAR_BASMA_DESC"
+msgstr "Lands silently, but moves slower."
+
+msgid "CHAR_HAMUDE_DESC"
+msgstr "His flashlight reveals dangers."
+
+msgid "CHAR_HOSAM_DESC"
+msgstr "Throws a plush toy as a distraction."
+
+msgid "HUD_OBJECTIVE_GET_KEYS"
+msgstr "Get the keys"
+
+msgid "HUD_OBJECTIVE_RETURN_KEYS"
+msgstr "Put the keys back"
+
+msgid "HUD_OBJECTIVE_EXIT"
+msgstr "Go back to the door"
+
+msgid "HUD_PROMPT_HOLD"
+msgstr "Hold {input} a little at a time: don't let them jingle"
+
+msgid "HUD_PROMPT_HOLD_TOUCH"
+msgstr "Press and hold a little at a time: don't let them jingle"
+
+msgid "HUD_FATHER_WAKES"
+msgstr "Dad is waking up!"
+
+msgid "PAUSE_TITLE"
+msgstr "Paused"
+
+msgid "PAUSE_RESUME"
+msgstr "Resume"
+
+msgid "PAUSE_RESTART"
+msgstr "Restart level"
+
+msgid "PAUSE_TO_TITLE"
+msgstr "Main menu"
+
+msgid "RESULT_TITLE"
+msgstr "Well done!"
+
+msgid "RESULT_ZZZ_LOST"
+msgstr "Times dad stirred: {count}"
+
+msgid "RESULT_TIME"
+msgstr "Time: {time}"
+
+msgid "RESULT_CANDIES"
+msgstr "Sheep counted: {count}"
+
+msgid "RESULT_RETRY"
+msgstr "Play again"
+
+msgid "GAMEOVER_TITLE"
+msgstr "Game over"
+
+msgid "GAMEOVER_TEXT"
+msgstr "Dad woke up!"
+
+msgid "GAMEOVER_RETRY"
+msgstr "Try again"
+
+msgid "GAMEOVER_RESTART"
+msgstr "Start over"
+
+msgid "HUD_SCOLD"
+msgstr "My keys?! Back to bed, right now!"
+
+msgid "CUT_CAR_1"
+msgstr "Keys in hand, without a sound..."
+
+msgid "CUT_CAR_2"
+msgstr "A ride in Dad's car!"
+
+msgid "CUT_CAR_3"
+msgstr "Dawn is coming: put them back before he wakes up."
+
+msgid "CUT_SKIP"
+msgstr "Skip"
+
+msgid "DEMO_LABEL"
+msgstr "DEMO · Press to play"
+
+msgid "HUD_NOISE"
+msgstr "NOISE"
+
+msgid "HUD_FATHER_ASLEEP"
+msgstr "DAD IS ASLEEP"
+
+msgid "HUD_FATHER_STIRRING"
+msgstr "STIRRING..."
+
+msgid "HUD_FATHER_ALMOST"
+msgstr "ALMOST AWAKE!"
+
+msgid "HUD_FATHER_AWAKE"
+msgstr "AWAKE!"
+
+msgid "CHAR_COMING_SOON"
+msgstr "Coming soon"
+
+msgid "TUT_SNEAK"
+msgstr "Hold {sneak} to tiptoe: walking makes noise"
+
+msgid "TUT_SNEAK_TOUCH"
+msgstr "Push the stick gently to tiptoe: walking makes noise"
+
+msgid "TUT_JUMP"
+msgstr "Jump with {jump}: stepping on things left on the floor wakes Dad"
+
+msgid "TUT_JUMP_TOUCH"
+msgstr "Jump over things left on the floor: stepping on them wakes Dad"
+
+msgid "TUT_FREEZE"
+msgstr "If Dad stirs, freeze: if he sees you move, he wakes up"
+
+msgid "KEY_SPACE"
+msgstr "Space"
+
+msgid "MENU_SETTINGS"
+msgstr "Settings"
+
+msgid "SETTINGS_MUSIC"
+msgstr "Music"
+
+msgid "SETTINGS_SFX"
+msgstr "Sounds"
+
+msgid "SETTINGS_VOICES"
+msgstr "Voices"
+
+msgid "SETTINGS_FULLSCREEN"
+msgstr "Fullscreen: {state}"
+
+msgid "SETTINGS_ON"
+msgstr "on"
+
+msgid "SETTINGS_OFF"
+msgstr "off"
+
+msgid "TUT_FLASHLIGHT"
+msgstr "Hold {ability} to shine the flashlight: it shows what makes noise, but never point it at Dad"
+
+msgid "TUT_FLASHLIGHT_TOUCH"
+msgstr "Hold the star button to shine the flashlight: it shows what makes noise, but never point it at Dad"
+
+msgid "TUT_PLUSH"
+msgstr "Press {ability} to throw the plush toy: the dog and Dad look at it, not at you"
+
+msgid "TUT_PLUSH_TOUCH"
+msgstr "Press the star button to throw the plush toy: the dog and Dad look at it, not at you"
+
+msgid "SETTINGS_DIFFICULTY"
+msgstr "Difficulty: {level} ({hearts} ♥)"
+
+msgid "DIFFICULTY_EASY"
+msgstr "Easy"
+
+msgid "DIFFICULTY_NORMAL"
+msgstr "Normal"
+
+msgid "DIFFICULTY_HARD"
+msgstr "Hard"
+
+msgid "DIFFICULTY_TITLE"
+msgstr "How does Dad sleep?"
+
+msgid "DIFFICULTY_EASY_DESC"
+msgstr "He sleeps like a log: he rarely stirs, never sits up to look, and there is no alarm clock. Noisy things glow."
+
+msgid "DIFFICULTY_NORMAL_DESC"
+msgstr "The game as it is: Dad stirs, looks around the room, and the alarm clock rings at dawn."
+
+msgid "DIFFICULTY_HARD_DESC"
+msgstr "A light sleeper: he stirs a lot, looks for longer and never falls back asleep on his own. No hints, and night lights do not save."
+
+msgid "TUT_TRIP"
+msgstr "Dad is coming! Press {ability} to throw the plush toy at him: he trips"
+
+msgid "TUT_TRIP_TOUCH"
+msgstr "Dad is coming! Press the star button to throw the plush toy at him: he trips"
+
+msgid "RESULT_RANK_1"
+msgstr "By a whisker…"
+
+msgid "RESULT_RANK_2"
+msgstr "Cat feet"
+
+msgid "RESULT_RANK_3"
+msgstr "Pajama ninja!"
+
+msgid "CTRL_TITLE"
+msgstr "Controls"
+
+msgid "CTRL_MOVE"
+msgstr "Move"
+
+msgid "CTRL_SNEAK"
+msgstr "Tiptoe (hold)"
+
+msgid "CTRL_RUN"
+msgstr "Run (hold)"
+
+msgid "CTRL_JUMP"
+msgstr "Jump"
+
+msgid "CTRL_CROUCH"
+msgstr "Crouch"
+
+msgid "CTRL_INTERACT"
+msgstr "Keys (hold in short bursts)"
+
+msgid "CTRL_ABILITY"
+msgstr "Flashlight or plush toy"
+
+msgid "CTRL_PAUSE"
+msgstr "Pause"
+
+msgid "CTRL_PAD_MOVE"
+msgstr "Left stick or D-pad"
+
+msgid "CTRL_PAD_CROUCH"
+msgstr "Down"
+
+msgid "CTRL_TOUCH_MOVE"
+msgstr "Left stick"
+
+msgid "CTRL_TOUCH_SNEAK"
+msgstr "Push the stick gently"
+
+msgid "CTRL_TOUCH_RUN"
+msgstr "Arrows button"
+
+msgid "CTRL_TOUCH_JUMP"
+msgstr "Triangle button"
+
+msgid "CTRL_TOUCH_CROUCH"
+msgstr "Stick down"
+
+msgid "CTRL_TOUCH_INTERACT"
+msgstr "Circle button"
+
+msgid "CTRL_TOUCH_ABILITY"
+msgstr "Star button"
+
+msgid "CTRL_TOUCH_PAUSE"
+msgstr "Top button"
+
+msgid "CTRL_TIP"
+msgstr "While Dad snores he hears you less. If he stirs, stay still."
+
+msgid "NIGHT_LABEL"
+msgstr "Night {n}"
+
+msgid "NIGHTS_TITLE"
+msgstr "Choose a night"
+
+msgid "RESULT_NEXT_NIGHT"
+msgstr "Next night"
+
+msgid "NIGHT_1_NAME"
+msgstr "The first time"
+
+msgid "NIGHT_2_NAME"
+msgstr "The bed by the door"
+
+msgid "NIGHT_3_NAME"
+msgstr "Dad in the middle"
+
+msgid "NIGHT_4_NAME"
+msgstr "The old floor"
+
+msgid "NIGHT_5_NAME"
+msgstr "Backwards, after the party"
+
+msgid "HOWTO_TITLE"
+msgstr "How to play"
+
+msgid "HOWTO_GOAL"
+msgstr "Take the keys from the trousers and get back to the door without waking Dad. At dawn, put them back."
+
+msgid "HOWTO_NEXT"
+msgstr "Next"
+
+msgid "HOWTO_PLAY"
+msgstr "Let's play!"
+
+msgid "HOWTO_HIDE"
+msgstr "Don't show again"

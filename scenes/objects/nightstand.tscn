@@ -1,0 +1,15 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://cvlcqogiyi2ly" path="res://scripts/gameplay/furniture.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(20, 6)
+
+[node name="Nightstand" type="StaticBody2D" unique_id=1648483831]
+script = ExtResource("1")
+kind = "nightstand"
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=1055703376]
+position = Vector2(0, -8)
+shape = SubResource("shape")
+one_way_collision = true

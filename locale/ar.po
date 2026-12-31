@@ -1,0 +1,340 @@
+# Las llaves de papá — ar
+# BORRADOR: pendiente de revisión por un hablante nativo.
+msgid ""
+msgstr ""
+"Project-Id-Version: las-llaves-de-papa\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgid "GAME_TITLE"
+msgstr "مفاتيح بابا"
+
+msgid "GAME_SUBTITLE"
+msgstr "لا توقظه."
+
+msgid "MENU_PLAY"
+msgstr "العب"
+
+msgid "MENU_LANGUAGE"
+msgstr "اللغة"
+
+msgid "MENU_QUIT"
+msgstr "خروج"
+
+msgid "MENU_BACK"
+msgstr "رجوع"
+
+msgid "LANG_TITLE"
+msgstr "اللغة"
+
+msgid "CHAR_SELECT_TITLE"
+msgstr "اختر أحد الأبناء"
+
+msgid "CHAR_OSAMA_NAME"
+msgstr "أسامة"
+
+msgid "CHAR_BASMA_NAME"
+msgstr "بسمة"
+
+msgid "CHAR_HAMUDE_NAME"
+msgstr "حمودي"
+
+msgid "CHAR_HOSAM_NAME"
+msgstr "حسام"
+
+msgid "CHAR_OSAMA_DESC"
+msgstr "يركض ويقفز أبعد، لكنه يُحدث ضجيجًا أكثر."
+
+msgid "CHAR_BASMA_DESC"
+msgstr "تهبط بلا صوت، لكنها أبطأ."
+
+msgid "CHAR_HAMUDE_DESC"
+msgstr "مصباحه يكشف المخاطر."
+
+msgid "CHAR_HOSAM_DESC"
+msgstr "يرمي دمية لتشتيت الانتباه."
+
+msgid "HUD_OBJECTIVE_GET_KEYS"
+msgstr "خذ المفاتيح"
+
+msgid "HUD_OBJECTIVE_RETURN_KEYS"
+msgstr "أعد المفاتيح"
+
+msgid "HUD_OBJECTIVE_EXIT"
+msgstr "عُد إلى الباب"
+
+msgid "HUD_PROMPT_HOLD"
+msgstr "اضغط {input} قليلاً قليلاً حتى لا ترنّ المفاتيح"
+
+msgid "HUD_PROMPT_HOLD_TOUCH"
+msgstr "اضغط قليلاً قليلاً حتى لا ترنّ المفاتيح"
+
+msgid "HUD_FATHER_WAKES"
+msgstr "بابا يستيقظ!"
+
+msgid "PAUSE_TITLE"
+msgstr "إيقاف مؤقت"
+
+msgid "PAUSE_RESUME"
+msgstr "متابعة"
+
+msgid "PAUSE_RESTART"
+msgstr "إعادة المرحلة"
+
+msgid "PAUSE_TO_TITLE"
+msgstr "القائمة الرئيسية"
+
+msgid "RESULT_TITLE"
+msgstr "أحسنت!"
+
+msgid "RESULT_ZZZ_LOST"
+msgstr "مرات إزعاج بابا: {count}"
+
+msgid "RESULT_TIME"
+msgstr "الوقت: {time}"
+
+msgid "RESULT_CANDIES"
+msgstr "الخراف المعدودة: {count}"
+
+msgid "RESULT_RETRY"
+msgstr "العب مجددًا"
+
+msgid "GAMEOVER_TITLE"
+msgstr "انتهت اللعبة"
+
+msgid "GAMEOVER_TEXT"
+msgstr "استيقظ بابا!"
+
+msgid "GAMEOVER_RETRY"
+msgstr "حاول مرة أخرى"
+
+msgid "GAMEOVER_RESTART"
+msgstr "ابدأ من جديد"
+
+msgid "HUD_SCOLD"
+msgstr "مفاتيحي؟! إلى السرير حالاً!"
+
+msgid "CUT_CAR_1"
+msgstr "المفاتيح في اليد، بلا أي صوت..."
+
+msgid "CUT_CAR_2"
+msgstr "جولة في سيارة بابا!"
+
+msgid "CUT_CAR_3"
+msgstr "الفجر يقترب: يجب إعادتها قبل أن يستيقظ."
+
+msgid "CUT_SKIP"
+msgstr "تخطٍّ"
+
+msgid "DEMO_LABEL"
+msgstr "عرض · اضغط للعب"
+
+msgid "HUD_NOISE"
+msgstr "الضجيج"
+
+msgid "HUD_FATHER_ASLEEP"
+msgstr "بابا نائم"
+
+msgid "HUD_FATHER_STIRRING"
+msgstr "يتقلّب..."
+
+msgid "HUD_FATHER_ALMOST"
+msgstr "يكاد يستيقظ!"
+
+msgid "HUD_FATHER_AWAKE"
+msgstr "استيقظ!"
+
+msgid "CHAR_COMING_SOON"
+msgstr "قريبًا"
+
+msgid "TUT_SNEAK"
+msgstr "اضغط {sneak} مطولاً لتمشي على رؤوس أصابعك: المشي يُحدث ضجيجًا"
+
+msgid "TUT_SNEAK_TOUCH"
+msgstr "ادفع العصا قليلاً لتمشي على رؤوس أصابعك: المشي يُحدث ضجيجًا"
+
+msgid "TUT_JUMP"
+msgstr "اقفز بـ {jump}: الدوس على الأشياء المتروكة على الأرض يوقظ بابا"
+
+msgid "TUT_JUMP_TOUCH"
+msgstr "اقفز فوق الأشياء المتروكة على الأرض: الدوس عليها يوقظ بابا"
+
+msgid "TUT_FREEZE"
+msgstr "إذا تقلّب بابا فلا تتحرك: إن رآك تتحرك استيقظ"
+
+msgid "KEY_SPACE"
+msgstr "مسافة"
+
+msgid "MENU_SETTINGS"
+msgstr "الإعدادات"
+
+msgid "SETTINGS_MUSIC"
+msgstr "الموسيقى"
+
+msgid "SETTINGS_SFX"
+msgstr "المؤثرات"
+
+msgid "SETTINGS_VOICES"
+msgstr "الأصوات"
+
+msgid "SETTINGS_FULLSCREEN"
+msgstr "ملء الشاشة: {state}"
+
+msgid "SETTINGS_ON"
+msgstr "نعم"
+
+msgid "SETTINGS_OFF"
+msgstr "لا"
+
+msgid "TUT_FLASHLIGHT"
+msgstr "اضغط {ability} مطولاً لتضيء المصباح: يُظهر ما يُحدث ضجيجًا، لكن لا توجّهه نحو بابا"
+
+msgid "TUT_FLASHLIGHT_TOUCH"
+msgstr "اضغط زر النجمة مطولاً لتضيء المصباح: يُظهر ما يُحدث ضجيجًا، لكن لا توجّهه نحو بابا"
+
+msgid "TUT_PLUSH"
+msgstr "اضغط {ability} لترمي الدمية: الكلب وبابا ينظران إليها لا إليك"
+
+msgid "TUT_PLUSH_TOUCH"
+msgstr "اضغط زر النجمة لترمي الدمية: الكلب وبابا ينظران إليها لا إليك"
+
+msgid "SETTINGS_DIFFICULTY"
+msgstr "الصعوبة: {level} ({hearts} ♥)"
+
+msgid "DIFFICULTY_EASY"
+msgstr "سهل"
+
+msgid "DIFFICULTY_NORMAL"
+msgstr "عادي"
+
+msgid "DIFFICULTY_HARD"
+msgstr "صعب"
+
+msgid "DIFFICULTY_TITLE"
+msgstr "كيف ينام بابا؟"
+
+msgid "DIFFICULTY_EASY_DESC"
+msgstr "نومه ثقيل: قلّما يتقلّب، ولا ينهض لينظر، ولا يوجد منبّه. الأشياء التي تُصدر ضجيجاً تلمع."
+
+msgid "DIFFICULTY_NORMAL_DESC"
+msgstr "اللعبة كما هي: بابا يتقلّب وينظر في الغرفة، والمنبّه يرنّ عند الفجر."
+
+msgid "DIFFICULTY_HARD_DESC"
+msgstr "نومه خفيف: يتقلّب كثيراً، وينظر مدة أطول، ولا يعود إلى النوم وحده. بلا تلميحات، وأضواء الليل لا تحفظ."
+
+msgid "TUT_TRIP"
+msgstr "بابا قادم! اضغط {ability} لترمي الدمية أمامه: سيتعثّر"
+
+msgid "TUT_TRIP_TOUCH"
+msgstr "بابا قادم! اضغط زر النجمة لترمي الدمية أمامه: سيتعثّر"
+
+msgid "RESULT_RANK_1"
+msgstr "نجوتَ بأعجوبة…"
+
+msgid "RESULT_RANK_2"
+msgstr "أقدام القطّ"
+
+msgid "RESULT_RANK_3"
+msgstr "نينجا البيجاما!"
+
+msgid "CTRL_TITLE"
+msgstr "التحكم"
+
+msgid "CTRL_MOVE"
+msgstr "الحركة"
+
+msgid "CTRL_SNEAK"
+msgstr "المشي على رؤوس الأصابع (اضغط مطولاً)"
+
+msgid "CTRL_RUN"
+msgstr "الركض (اضغط مطولاً)"
+
+msgid "CTRL_JUMP"
+msgstr "القفز"
+
+msgid "CTRL_CROUCH"
+msgstr "الانحناء"
+
+msgid "CTRL_INTERACT"
+msgstr "المفاتيح (اضغط على دفعات)"
+
+msgid "CTRL_ABILITY"
+msgstr "المصباح أو الدمية"
+
+msgid "CTRL_PAUSE"
+msgstr "إيقاف مؤقت"
+
+msgid "CTRL_PAD_MOVE"
+msgstr "العصا اليسرى أو الأسهم"
+
+msgid "CTRL_PAD_CROUCH"
+msgstr "أسفل"
+
+msgid "CTRL_TOUCH_MOVE"
+msgstr "العصا على اليسار"
+
+msgid "CTRL_TOUCH_SNEAK"
+msgstr "ادفع العصا قليلاً"
+
+msgid "CTRL_TOUCH_RUN"
+msgstr "زر الأسهم"
+
+msgid "CTRL_TOUCH_JUMP"
+msgstr "زر المثلث"
+
+msgid "CTRL_TOUCH_CROUCH"
+msgstr "العصا إلى الأسفل"
+
+msgid "CTRL_TOUCH_INTERACT"
+msgstr "زر الدائرة"
+
+msgid "CTRL_TOUCH_ABILITY"
+msgstr "زر النجمة"
+
+msgid "CTRL_TOUCH_PAUSE"
+msgstr "الزر العلوي"
+
+msgid "CTRL_TIP"
+msgstr "حين يشخر بابا يسمعك أقل. وإن تقلّب فلا تتحرك."
+
+msgid "NIGHT_LABEL"
+msgstr "الليلة {n}"
+
+msgid "NIGHTS_TITLE"
+msgstr "اختر الليلة"
+
+msgid "RESULT_NEXT_NIGHT"
+msgstr "الليلة التالية"
+
+msgid "NIGHT_1_NAME"
+msgstr "المرة الأولى"
+
+msgid "NIGHT_2_NAME"
+msgstr "السرير بجانب الباب"
+
+msgid "NIGHT_3_NAME"
+msgstr "بابا في الوسط"
+
+msgid "NIGHT_4_NAME"
+msgstr "الأرضية القديمة"
+
+msgid "NIGHT_5_NAME"
+msgstr "بالعكس، بعد الحفلة"
+
+msgid "HOWTO_TITLE"
+msgstr "طريقة اللعب"
+
+msgid "HOWTO_GOAL"
+msgstr "خذ المفاتيح من البنطلون وعد إلى الباب دون أن توقظ بابا. وعند الفجر أعِدها."
+
+msgid "HOWTO_NEXT"
+msgstr "التالي"
+
+msgid "HOWTO_PLAY"
+msgstr "هيا نلعب!"
+
+msgid "HOWTO_HIDE"
+msgstr "لا تُظهره مرة أخرى"

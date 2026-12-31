@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://blmuwnbrqm7sl" path="res://scripts/gameplay/remote.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(10, 5)
+
+[node name="Remote" type="Area2D" unique_id=1479935185]
+script = ExtResource("1")
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=1840253926]
+position = Vector2(0, 5.5)
+shape = SubResource("shape")

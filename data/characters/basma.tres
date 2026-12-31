@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="CharacterStats" format=3]
+
+[ext_resource type="Script" uid="uid://ccesodu2c3wxc" path="res://scripts/player/character_stats.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"basma"
+name_key = "CHAR_BASMA_NAME"
+desc_key = "CHAR_BASMA_DESC"
+color = Color(0.7, 0.55, 0.9, 1)
+speed_mult = 0.9
+auto_soft_landing = true

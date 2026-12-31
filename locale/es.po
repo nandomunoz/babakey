@@ -1,0 +1,339 @@
+# Las llaves de papá — es
+msgid ""
+msgstr ""
+"Project-Id-Version: las-llaves-de-papa\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "GAME_TITLE"
+msgstr "Las llaves de papá"
+
+msgid "GAME_SUBTITLE"
+msgstr "Que no se despierte."
+
+msgid "MENU_PLAY"
+msgstr "Jugar"
+
+msgid "MENU_LANGUAGE"
+msgstr "Idioma"
+
+msgid "MENU_QUIT"
+msgstr "Salir"
+
+msgid "MENU_BACK"
+msgstr "Volver"
+
+msgid "LANG_TITLE"
+msgstr "Idioma"
+
+msgid "CHAR_SELECT_TITLE"
+msgstr "Elige a un hijo"
+
+msgid "CHAR_OSAMA_NAME"
+msgstr "Osama"
+
+msgid "CHAR_BASMA_NAME"
+msgstr "Basma"
+
+msgid "CHAR_HAMUDE_NAME"
+msgstr "Hamude"
+
+msgid "CHAR_HOSAM_NAME"
+msgstr "Hosam"
+
+msgid "CHAR_OSAMA_DESC"
+msgstr "Corre y salta más, pero hace más ruido."
+
+msgid "CHAR_BASMA_DESC"
+msgstr "Aterriza sin ruido, pero es más lenta."
+
+msgid "CHAR_HAMUDE_DESC"
+msgstr "Su linterna revela los peligros."
+
+msgid "CHAR_HOSAM_DESC"
+msgstr "Lanza un peluche para distraer."
+
+msgid "HUD_OBJECTIVE_GET_KEYS"
+msgstr "Coge las llaves"
+
+msgid "HUD_OBJECTIVE_RETURN_KEYS"
+msgstr "Devuelve las llaves"
+
+msgid "HUD_OBJECTIVE_EXIT"
+msgstr "Vuelve a la puerta"
+
+msgid "HUD_PROMPT_HOLD"
+msgstr "Mantén {input} poco a poco: que no tintineen"
+
+msgid "HUD_PROMPT_HOLD_TOUCH"
+msgstr "Mantén pulsado poco a poco: que no tintineen"
+
+msgid "HUD_FATHER_WAKES"
+msgstr "¡Papá se despierta!"
+
+msgid "PAUSE_TITLE"
+msgstr "Pausa"
+
+msgid "PAUSE_RESUME"
+msgstr "Seguir"
+
+msgid "PAUSE_RESTART"
+msgstr "Reiniciar nivel"
+
+msgid "PAUSE_TO_TITLE"
+msgstr "Menú principal"
+
+msgid "RESULT_TITLE"
+msgstr "¡Conseguido!"
+
+msgid "RESULT_ZZZ_LOST"
+msgstr "Sustos a papá: {count}"
+
+msgid "RESULT_TIME"
+msgstr "Tiempo: {time}"
+
+msgid "RESULT_CANDIES"
+msgstr "Ovejitas contadas: {count}"
+
+msgid "RESULT_RETRY"
+msgstr "Repetir"
+
+msgid "GAMEOVER_TITLE"
+msgstr "Fin de la partida"
+
+msgid "GAMEOVER_TEXT"
+msgstr "¡Papá se ha despertado!"
+
+msgid "GAMEOVER_RETRY"
+msgstr "Reintentar"
+
+msgid "GAMEOVER_RESTART"
+msgstr "Empezar de nuevo"
+
+msgid "HUD_SCOLD"
+msgstr "¡¿Mis llaves?! ¡A la cama ahora mismo!"
+
+msgid "CUT_CAR_1"
+msgstr "Con las llaves en la mano, sin hacer ruido..."
+
+msgid "CUT_CAR_2"
+msgstr "¡Una vuelta en el coche de papá!"
+
+msgid "CUT_CAR_3"
+msgstr "Ya amanece: hay que devolverlas antes de que se despierte."
+
+msgid "CUT_SKIP"
+msgstr "Saltar"
+
+msgid "DEMO_LABEL"
+msgstr "DEMO · Pulsa para jugar"
+
+msgid "HUD_NOISE"
+msgstr "RUIDO"
+
+msgid "HUD_FATHER_ASLEEP"
+msgstr "PAPÁ DUERME"
+
+msgid "HUD_FATHER_STIRRING"
+msgstr "SE REVUELVE..."
+
+msgid "HUD_FATHER_ALMOST"
+msgstr "¡CASI DESPIERTO!"
+
+msgid "HUD_FATHER_AWAKE"
+msgstr "¡DESPIERTO!"
+
+msgid "CHAR_COMING_SOON"
+msgstr "Próximamente"
+
+msgid "TUT_SNEAK"
+msgstr "Mantén {sneak} para ir de puntillas: andar hace ruido"
+
+msgid "TUT_SNEAK_TOUCH"
+msgstr "Empuja poco la palanca para ir de puntillas: andar hace ruido"
+
+msgid "TUT_JUMP"
+msgstr "Salta con {jump}: pisar lo que hay por el suelo despierta a papá"
+
+msgid "TUT_JUMP_TOUCH"
+msgstr "Salta lo que hay por el suelo: pisarlo despierta a papá"
+
+msgid "TUT_FREEZE"
+msgstr "Si papá se revuelve, no te muevas: si te ve, se desvela"
+
+msgid "KEY_SPACE"
+msgstr "Espacio"
+
+msgid "MENU_SETTINGS"
+msgstr "Ajustes"
+
+msgid "SETTINGS_MUSIC"
+msgstr "Música"
+
+msgid "SETTINGS_SFX"
+msgstr "Sonidos"
+
+msgid "SETTINGS_VOICES"
+msgstr "Voces"
+
+msgid "SETTINGS_FULLSCREEN"
+msgstr "Pantalla completa: {state}"
+
+msgid "SETTINGS_ON"
+msgstr "sí"
+
+msgid "SETTINGS_OFF"
+msgstr "no"
+
+msgid "TUT_FLASHLIGHT"
+msgstr "Mantén {ability} para alumbrar con la linterna: enseña lo que hace ruido, pero no apuntes a papá"
+
+msgid "TUT_FLASHLIGHT_TOUCH"
+msgstr "Mantén el botón de la estrella para alumbrar: enseña lo que hace ruido, pero no apuntes a papá"
+
+msgid "TUT_PLUSH"
+msgstr "Pulsa {ability} para lanzar el peluche: el perro y papá lo miran a él y no a ti"
+
+msgid "TUT_PLUSH_TOUCH"
+msgstr "Pulsa el botón de la estrella para lanzar el peluche: el perro y papá lo miran a él y no a ti"
+
+msgid "SETTINGS_DIFFICULTY"
+msgstr "Dificultad: {level} ({hearts} ♥)"
+
+msgid "DIFFICULTY_EASY"
+msgstr "Fácil"
+
+msgid "DIFFICULTY_NORMAL"
+msgstr "Normal"
+
+msgid "DIFFICULTY_HARD"
+msgstr "Difícil"
+
+msgid "DIFFICULTY_TITLE"
+msgstr "¿Cómo duerme papá?"
+
+msgid "DIFFICULTY_EASY_DESC"
+msgstr "Duerme como un tronco: se revuelve poco, no se incorpora a mirar y no hay despertador. Lo que hace ruido brilla."
+
+msgid "DIFFICULTY_NORMAL_DESC"
+msgstr "El juego tal como es: papá se revuelve, mira por el cuarto y el despertador suena al amanecer."
+
+msgid "DIFFICULTY_HARD_DESC"
+msgstr "Sueño ligero: se revuelve mucho, mira más rato y no recupera el sueño solo. Sin pistas, y las luces de noche no guardan."
+
+msgid "TUT_TRIP"
+msgstr "¡Que viene papá! Pulsa {ability} para tirarle el peluche: tropieza"
+
+msgid "TUT_TRIP_TOUCH"
+msgstr "¡Que viene papá! Pulsa el botón de la estrella para tirarle el peluche: tropieza"
+
+msgid "RESULT_RANK_1"
+msgstr "Por los pelos…"
+
+msgid "RESULT_RANK_2"
+msgstr "Pies de gato"
+
+msgid "RESULT_RANK_3"
+msgstr "¡Ninja en pijama!"
+
+msgid "CTRL_TITLE"
+msgstr "Controles"
+
+msgid "CTRL_MOVE"
+msgstr "Moverse"
+
+msgid "CTRL_SNEAK"
+msgstr "Ir de puntillas (mantener)"
+
+msgid "CTRL_RUN"
+msgstr "Correr (mantener)"
+
+msgid "CTRL_JUMP"
+msgstr "Saltar"
+
+msgid "CTRL_CROUCH"
+msgstr "Agacharse"
+
+msgid "CTRL_INTERACT"
+msgstr "Llaves (mantener a pulsos)"
+
+msgid "CTRL_ABILITY"
+msgstr "Linterna o peluche"
+
+msgid "CTRL_PAUSE"
+msgstr "Pausa"
+
+msgid "CTRL_PAD_MOVE"
+msgstr "Palanca izquierda o cruceta"
+
+msgid "CTRL_PAD_CROUCH"
+msgstr "Abajo"
+
+msgid "CTRL_TOUCH_MOVE"
+msgstr "Palanca de la izquierda"
+
+msgid "CTRL_TOUCH_SNEAK"
+msgstr "Empujar poco la palanca"
+
+msgid "CTRL_TOUCH_RUN"
+msgstr "Botón de las flechas"
+
+msgid "CTRL_TOUCH_JUMP"
+msgstr "Botón del triángulo"
+
+msgid "CTRL_TOUCH_CROUCH"
+msgstr "Palanca hacia abajo"
+
+msgid "CTRL_TOUCH_INTERACT"
+msgstr "Botón del círculo"
+
+msgid "CTRL_TOUCH_ABILITY"
+msgstr "Botón de la estrella"
+
+msgid "CTRL_TOUCH_PAUSE"
+msgstr "Botón de arriba"
+
+msgid "CTRL_TIP"
+msgstr "Mientras papá ronca se te oye menos. Si se revuelve, quédate quieto."
+
+msgid "NIGHT_LABEL"
+msgstr "Noche {n}"
+
+msgid "NIGHTS_TITLE"
+msgstr "Elige la noche"
+
+msgid "RESULT_NEXT_NIGHT"
+msgstr "Siguiente noche"
+
+msgid "NIGHT_1_NAME"
+msgstr "La primera vez"
+
+msgid "NIGHT_2_NAME"
+msgstr "La cama junto a la puerta"
+
+msgid "NIGHT_3_NAME"
+msgstr "Papá en medio"
+
+msgid "NIGHT_4_NAME"
+msgstr "El suelo viejo"
+
+msgid "NIGHT_5_NAME"
+msgstr "Al revés, tras la fiesta"
+
+msgid "HOWTO_TITLE"
+msgstr "Cómo se juega"
+
+msgid "HOWTO_GOAL"
+msgstr "Saca las llaves del pantalón y vuelve a la puerta sin despertar a papá. Al amanecer, devuélvelas."
+
+msgid "HOWTO_NEXT"
+msgstr "Siguiente"
+
+msgid "HOWTO_PLAY"
+msgstr "¡A jugar!"
+
+msgid "HOWTO_HIDE"
+msgstr "No volver a mostrar"

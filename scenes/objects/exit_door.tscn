@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c6uaxc5lbkvo8" path="res://scripts/gameplay/exit_door.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(12, 30)
+
+[node name="ExitDoor" type="Area2D" unique_id=268787981]
+script = ExtResource("1")
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=1970393041]
+position = Vector2(0, -7)
+shape = SubResource("shape")

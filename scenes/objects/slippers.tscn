@@ -1,0 +1,14 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://ytspqgfpptta" path="res://scripts/gameplay/toy.gd" id="1"]
+
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(16, 6)
+
+[node name="Slippers" type="Area2D" unique_id=127884306]
+script = ExtResource("1")
+kind = "slippers"
+
+[node name="Shape" type="CollisionShape2D" parent="." unique_id=1207927407]
+position = Vector2(0, 5)
+shape = SubResource("shape")
