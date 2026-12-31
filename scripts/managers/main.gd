@@ -69,9 +69,7 @@ var _fade_tween: Tween
 
 
 func _fit_world() -> void :
-	var detail: = _quality.world_detail() if _quality else WORLD_DETAIL
-	_world_container.scale = Vector2.ONE / detail
-	world.size = Vector2i((get_viewport().get_visible_rect().size * detail).ceil())
+	world.size = Vector2i((get_viewport().get_visible_rect().size * WORLD_DETAIL).ceil())
 
 
 func _ready() -> void :
@@ -81,11 +79,11 @@ func _ready() -> void :
 	if OS.has_feature("web"):
 		_quality = WebQuality.new()
 		add_child(_quality)
-		_quality.changed.connect(_fit_world)
 
 	_world_container = SubViewportContainer.new()
 	_world_container.name = "WorldContainer"
 	_world_container.process_mode = Node.PROCESS_MODE_PAUSABLE
+	_world_container.scale = Vector2.ONE / WORLD_DETAIL
 	_world_container.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
 	_world_container.layout_direction = Control.LAYOUT_DIRECTION_LTR
 	_world_container.mouse_filter = Control.MOUSE_FILTER_IGNORE

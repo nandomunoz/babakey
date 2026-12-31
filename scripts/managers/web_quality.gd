@@ -1,17 +1,14 @@
 class_name WebQuality
 extends Node
 
-# Solo web: si el juego no llega a MIN_FPS durante dos mediciones seguidas, baja un nivel de
-# calidad y lo recuerda. 0 = completa, 1 = pantalla a media resolución, 2 = además, mundo x1.
+# Solo web: si el juego no llega a MIN_FPS durante dos mediciones seguidas, pasa a
+# media resolución y lo recuerda.
 
 const MIN_FPS: = 50.0
 const WINDOW: = 2.5
 const WARMUP: = 2.0
-const MAX_LEVEL: = 2
 
-signal changed
-
-var level: = 0
+var low: = false
 var _time: = 0.0
 var _frames: = 0
 var _slow: = 0
@@ -19,12 +16,8 @@ var _warmup: = WARMUP
 
 
 func _ready() -> void:
-	level = clampi(int(SaveManager.get_value("settings", "web_quality", 0)), 0, MAX_LEVEL)
+	low = bool(SaveManager.get_value("settings", "web_low_res", false))
 	_apply()
-
-
-func world_detail() -> float:
-	return 1.0 if level >= 2 else 2.0
 
 
 func skip() -> void:
@@ -35,7 +28,7 @@ func skip() -> void:
 
 
 func measure(delta: float) -> void:
-	if level >= MAX_LEVEL:
+	if low:
 		return
 	if delta > 0.5:
 		skip()
@@ -51,12 +44,10 @@ func measure(delta: float) -> void:
 	_time = 0.0
 	_frames = 0
 	if _slow >= 2:
-		level += 1
-		SaveManager.set_value("settings", "web_quality", level)
-		skip()
+		low = true
+		SaveManager.set_value("settings", "web_low_res", low)
 		_apply()
 
 
 func _apply() -> void:
-	JavaScriptBridge.eval("window.babakeyLowRes && babakeyLowRes(%s)" % ("true" if level >= 1 else "false"), true)
-	changed.emit()
+	JavaScriptBridge.eval("window.babakeyLowRes && babakeyLowRes(%s)" % ("true" if low else "false"), true)
